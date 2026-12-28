@@ -507,11 +507,11 @@
   
     <!-- 문자 상담 -->
     <div style="width: 90%; max-width: 420px; margin-top: 24px; display: flex; flex-direction: column; gap: 10px;">
-        <h3 style="display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 15px; font-weight: bold;"><img src="heimhome.png" alt="" width="28" height="28" style="object-fit: contain;">대표건축사에게 문자 상담</h3>
+        <h3 style="display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 15px; font-weight: bold;"><img src="heimhome.png" alt="" width="28" height="28" style="object-fit: contain;">대표 건축사에게 문자 상담</h3>
         <input id="smsAddr" type="text" placeholder="대지 주소 (예: 부천시 ○○동 123-4)" aria-label="대지 주소" style="padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px;">
         <textarea id="smsText" rows="5" placeholder="상담 내용 (용도변경, 신축, 증축 등)" aria-label="상담 내용" style="padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px;"></textarea>
         <button type="button" onclick="sendSms()" style="height: 50px; background: #111; color: #fff; border: 0; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer;">문자 보내기</button>
-        <p id="smsMsg" role="status" style="font-size: 0.85rem; color: #777; text-align: center;">휴대폰에서 누르면 문자창이 열립니다. 문자 앱에서 전송을 눌러야 접수됩니다.</p>
+        <p id="smsMsg" role="status" style="font-size: 0.85rem; color: #777; text-align: center;">휴대폰에서 누르면 문자창이 열립니다.</p>
     </div>
     <script>
         var SMS_NUMBER = '01026935088'; // 문자를 받을 휴대폰 번호 (숫자만)
